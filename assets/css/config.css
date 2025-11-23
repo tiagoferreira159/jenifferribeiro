@@ -1,0 +1,203 @@
+/**
+ * Configurações Customizáveis - Dra. Jeniffer Ribeiro
+ * 
+ * Este arquivo contém variáveis que podem ser facilmente alteradas
+ * para personalizar cores, espaçamentos e outras propriedades do design.
+ */
+
+:root {
+  /* === CORES PRINCIPAIS === */
+  --brand-primary: #667eea;
+  --brand-secondary: #764ba2;
+  --brand-accent: #28a745;
+  --whatsapp-green: #25D366;
+  
+  /* === CORES DE TEXTO === */
+  --text-primary: #2c3e50;
+  --text-secondary: #5a6c7d;
+  --text-muted: #95a5a6;
+  --text-light: #ecf0f1;
+  
+  /* === CORES DE FUNDO === */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f8f9fa;
+  --bg-light: #ecf0f1;
+  --bg-dark: #2c3e50;
+  
+  /* === GRADIENTES === */
+  --gradient-primary: linear-gradient(135deg, var(--brand-primary) 0%, var(--brand-secondary) 100%);
+  --gradient-secondary: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  --gradient-success: linear-gradient(135deg, var(--whatsapp-green) 0%, #128C7E 100%);
+  --gradient-hero: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+  
+  /* === SOMBRAS === */
+  --shadow-light: 0 4px 6px rgba(0, 0, 0, 0.1);
+  --shadow-medium: 0 8px 25px rgba(0, 0, 0, 0.15);
+  --shadow-strong: 0 15px 35px rgba(0, 0, 0, 0.2);
+  --shadow-floating: 0 20px 40px rgba(0, 0, 0, 0.1);
+  
+  /* === BORDAS === */
+  --border-radius-small: 8px;
+  --border-radius-medium: 15px;
+  --border-radius-large: 20px;
+  --border-radius-xl: 30px;
+  
+  /* === ESPAÇAMENTOS === */
+  --spacing-xs: 0.5rem;    /* 8px */
+  --spacing-sm: 1rem;      /* 16px */
+  --spacing-md: 1.5rem;    /* 24px */
+  --spacing-lg: 2rem;      /* 32px */
+  --spacing-xl: 3rem;      /* 48px */
+  --spacing-xxl: 4rem;     /* 64px */
+  
+  /* === ESPAÇAMENTOS DE SEÇÕES === */
+  --section-padding: 100px;
+  --section-padding-mobile: 60px;
+  --inner-padding: 60px;
+  --inner-padding-mobile: 40px;
+  
+  /* === TIPOGRAFIA === */
+  --font-family-primary: 'Poppins', sans-serif;
+  --font-family-secondary: 'Inter', sans-serif;
+  
+  /* Tamanhos de fonte */
+  --font-size-xs: 0.75rem;    /* 12px */
+  --font-size-sm: 0.875rem;   /* 14px */
+  --font-size-base: 1rem;     /* 16px */
+  --font-size-lg: 1.125rem;   /* 18px */
+  --font-size-xl: 1.25rem;    /* 20px */
+  --font-size-2xl: 1.5rem;    /* 24px */
+  --font-size-3xl: 2rem;      /* 32px */
+  --font-size-4xl: 2.5rem;    /* 40px */
+  --font-size-5xl: 3.5rem;    /* 56px */
+  
+  /* Pesos de fonte */
+  --font-weight-light: 300;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+  --font-weight-black: 900;
+  
+  /* === TRANSIÇÕES === */
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.3s ease;
+  --transition-slow: 0.5s ease;
+  
+  /* === Z-INDEX === */
+  --z-dropdown: 1000;
+  --z-sticky: 1020;
+  --z-fixed: 1030;
+  --z-modal-backdrop: 1040;
+  --z-modal: 1050;
+  --z-popover: 1060;
+  --z-tooltip: 1070;
+  --z-loading: 9999;
+  
+  /* === BREAKPOINTS (para referência) === */
+  --breakpoint-xs: 0;
+  --breakpoint-sm: 576px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 992px;
+  --breakpoint-xl: 1200px;
+  --breakpoint-xxl: 1400px;
+}
+
+/* === CONFIGURAÇÕES ESPECÍFICAS DO PROJETO === */
+
+/* Altura da navbar */
+:root {
+  --navbar-height: 76px;
+  --navbar-height-mobile: 70px;
+}
+
+/* Configurações do carrossel */
+:root {
+  --carousel-height: 70vh;
+  --carousel-height-mobile: 50vh;
+}
+
+/* Configurações dos cards de serviço */
+:root {
+  --service-card-padding: 2.5rem 2rem;
+  --service-card-padding-mobile: 2rem 1.5rem;
+  --service-icon-size: 80px;
+  --service-icon-size-mobile: 60px;
+}
+
+/* === MODO ESCURO (PREPARAÇÃO) === */
+[data-theme="dark"] {
+  --bg-primary: #1a1a1a;
+  --bg-secondary: #2c2c2c;
+  --text-primary: #ffffff;
+  --text-secondary: #cccccc;
+  --text-muted: #999999;
+}
+
+/* === CONFIGURAÇÕES DE ANIMAÇÃO === */
+:root {
+  --animation-duration-fast: 0.2s;
+  --animation-duration-normal: 0.3s;
+  --animation-duration-slow: 0.6s;
+  --animation-duration-counter: 2s;
+  
+  --carousel-interval: 4s;
+  --loading-delay: 1s;
+}
+
+/* === CONFIGURAÇÕES DE FORMA DE BOTÃO === */
+:root {
+  --btn-border-radius: 50px;
+  --btn-padding-y: 15px;
+  --btn-padding-x: 35px;
+  --btn-font-weight: var(--font-weight-semibold);
+  --btn-text-transform: uppercase;
+  --btn-letter-spacing: 0.5px;
+}
+
+/* === CONFIGURAÇÕES ESPECÍFICAS DE SEÇÕES === */
+
+/* Hero Section */
+:root {
+  --hero-title-size: 3.5rem;
+  --hero-title-size-mobile: 2.2rem;
+  --hero-subtitle-size: 1.3rem;
+  --hero-subtitle-size-mobile: 1.1rem;
+}
+
+/* About Section */
+:root {
+  --doctor-photo-size: 280px;
+  --doctor-photo-size-mobile: 200px;
+  --doctor-photo-border: 6px solid white;
+}
+
+/* Services Section */
+:root {
+  --service-card-hover-transform: translateY(-10px);
+  --service-icon-hover-transform: scale(1.1);
+}
+
+/* Contact Section */
+:root {
+  --whatsapp-btn-padding: 20px 50px;
+  --whatsapp-btn-font-size: 1.2rem;
+}
+
+/* === UTILITÁRIOS DE COR === */
+.text-brand-primary { color: var(--brand-primary) !important; }
+.text-brand-secondary { color: var(--brand-secondary) !important; }
+.bg-brand-primary { background-color: var(--brand-primary) !important; }
+.bg-brand-secondary { background-color: var(--brand-secondary) !important; }
+
+/* === UTILITÁRIOS DE SOMBRA === */
+.shadow-custom-light { box-shadow: var(--shadow-light) !important; }
+.shadow-custom-medium { box-shadow: var(--shadow-medium) !important; }
+.shadow-custom-strong { box-shadow: var(--shadow-strong) !important; }
+
+/* === UTILITÁRIOS DE BORDER RADIUS === */
+.rounded-custom-sm { border-radius: var(--border-radius-small) !important; }
+.rounded-custom-md { border-radius: var(--border-radius-medium) !important; }
+.rounded-custom-lg { border-radius: var(--border-radius-large) !important; }
+.rounded-custom-xl { border-radius: var(--border-radius-xl) !important; }
